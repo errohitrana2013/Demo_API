@@ -3,11 +3,17 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Api.LoginAPITest">
+      <class name="Demo.com.ContactFormApiTest">
         <methods>
-          <include name="loginTest"/>
+          <include name="testContactFormSubmission_InvalidPhoneNumber"/>
+          <include name="testContactFormSubmission_InvalidEmail"/>
+          <include name="setup"/>
+          <include name="testContactFormSubmission_MissingRequiredFields"/>
+          <include name="testContactFormSubmission_LongMessage"/>
+          <include name="testContactFormSubmission_EmptyBody"/>
+          <include name="testContactFormSubmission_Success"/>
         </methods>
-      </class> <!-- Api.LoginAPITest -->
+      </class> <!-- Demo.com.ContactFormApiTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
